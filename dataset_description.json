@@ -1,0 +1,35 @@
+{
+  "Name": "Functional Near-Infrared Spectroscopy Reveals Delayed Hemodynamic Changes in the Primary Motor Cortex During Fine Motor Tasks and Decreased Interhemispheric Connectivity in Parkinson's Disease Patient",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Guevara, Edgar",
+    "Rivas-Ruvalcaba, Francisco Javier",
+    "Kolosovas-Machuca, Eleazar Samuel",
+    "Ramírez-Elías, Miguel G.",
+    "Díaz de Leon Zapata, Ramón",
+    "Ramirez-GarciaLuna, Jose Luis",
+    "Ildefonso Rodriguez-Leyva"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.11391054",
+    "https://zenodo.org/doi/10.5281/zenodo.11391054",
+    "https://doi.org/10.1117/1.nph.11.2.025004"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "e51079b965",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.5281/zenodo.11391054",
+      "URL": "https://zenodo.org/doi/10.5281/zenodo.11391054"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1117/1.nph.11.2.025004)."
+}

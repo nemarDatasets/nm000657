@@ -1,0 +1,9 @@
+{
+  "TaskName": "fingertapping",
+  "SamplingFrequency": 75.0002,
+  "NIRSChannelCount": 44,
+  "NIRSSourceOptodeCount": 10,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 799.371,
+  "RecordingType": "continuous"
+}
