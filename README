@@ -58,7 +58,7 @@ This dataset contains functional near-infrared spectroscopy (fNIRS) data from 20
 
 - Sampling rate differs between files (25, 50 or 75 Hz), also between the tasks of one subject; each file keeps its own time vector..
 
-## Source data, code and quality checks (version 1.0.1)
+## Source data, code and quality checks (version 1.0.2)
 
 - sourcedata/zenodo_11391054/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
