@@ -1,0 +1,127 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Guevara, Edgar": {
+      "orcid": "0000-0002-2313-2810",
+      "affiliations": [
+        {
+          "name": "CONACYT-Universidad Autonoma de San Luis Potosi"
+        }
+      ]
+    },
+    "Rivas-Ruvalcaba, Francisco Javier": {
+      "orcid": "0000-0003-3592-357X",
+      "affiliations": [
+        {
+          "name": "Neurology, Hospital Central Dr Ignacio Morones Prieto"
+        }
+      ]
+    },
+    "Kolosovas-Machuca, Eleazar Samuel": {
+      "orcid": "0000-0002-7583-8655",
+      "affiliations": [
+        {
+          "name": "Faculty of Science, Universidad Autónoma de San Luis Potosí"
+        }
+      ]
+    },
+    "Ramírez-Elías, Miguel G.": {
+      "orcid": "0000-0001-5233-9581",
+      "affiliations": [
+        {
+          "name": "Faculty of Science, Universidad Autónoma de San Luis Potosí"
+        }
+      ]
+    },
+    "Díaz de Leon Zapata, Ramón": {
+      "orcid": "0000-0003-1029-288X",
+      "affiliations": [
+        {
+          "name": "Tecnológico Nacional de México Campus San Luis Potosí"
+        }
+      ]
+    },
+    "Ramirez-GarciaLuna, Jose Luis": {
+      "orcid": "0000-0002-3953-9762",
+      "affiliations": [
+        {
+          "name": "Division of Surgery, Hospital Central \"Dr. Ignacio Morones Prieto\""
+        }
+      ]
+    },
+    "Ildefonso Rodriguez-Leyva": {
+      "orcid": "0000-0002-3316-1471",
+      "affiliations": [
+        {
+          "name": "Neurology, Hospital Central Dr Ignacio Morones Prieto"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.11391054",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1117/1.nph.11.2.025004",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000657",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000657",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Functional Near-Infrared Spectroscopy Reveals Delayed Hemodynamic Changes in the Primary Motor Cortex During Fine Motor Tasks and Decreased Interhemispheric Connectivity in Parkinson's Disease Patient",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "763 MB (121 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 20 patients with Parkinson's disease and 20 age- and sex-matched healthy controls, acquired during finger-tapping, resting-state and walking tasks. The data support analysis of delayed hemodynamic responses in the primary motor cortex during fine motor tasks and of reduced resting-state interhemispheric functional connectivity in Parkinson's disease. This is a BIDS-NIRS conversion of raw continuous-wave SNIRF recordings.",
+  "methods_description": "Continuous-wave fNIRS recorded at wavelengths of 757 and 843 nm, stored as raw CW intensity in SNIRF format with sampling rates of 25, 50 or 75 Hz. Tasks were finger tapping, resting state and walking, with 13 auxiliary channels and a flat 2-D probe layout.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Parkinson Disease",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
+    },
+    {
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+    },
+    {
+      "term": "functional connectivity"
+    },
+    {
+      "term": "finger tapping"
+    },
+    {
+      "term": "hemodynamic response"
+    }
+  ],
+  "source_hash": "03cefd67e2ed118bd548c482f47bf77679662eeeed6f92d738a8ffb51d0c8ec9"
+}
