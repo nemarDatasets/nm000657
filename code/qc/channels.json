@@ -1,0 +1,133 @@
+{
+ "id": "zenodo_11391054",
+ "qc_version": "qc-1",
+ "n_recordings": 120,
+ "n_read": 120,
+ "channels_per_recording": {
+  "44": 120
+ },
+ "n_subjects": 40,
+ "recordings_per_subject": {
+  "3": 40
+ },
+ "channels_per_subject_max": {
+  "44": 40
+ },
+ "sources_used": {
+  "10": 120
+ },
+ "detectors_used": {
+  "8": 120
+ },
+ "sd_pairs": {
+  "22": 120
+ },
+ "wavelengths": {
+  "757,843": 120
+ },
+ "channel_types_total": {
+  "raw": 5280
+ },
+ "channel_type_sets": {
+  "raw:44": 120
+ },
+ "short_pairs": {
+  "22": 120
+ },
+ "short_how": {
+  "3D distance < 15 mm": 112,
+  "2D distance < 15 mm": 8
+ },
+ "layout_signatures": 1,
+ "layout_main_share": 1.0,
+ "outlier_recordings": [
+  {
+   "file": "sub-PD08/nirs/sub-PD08_task-restingstate_nirs.snirf",
+   "subject": "PD08",
+   "why": [
+    "pct_channels_flat_gt50=38.64%"
+   ]
+  },
+  {
+   "file": "sub-p003/nirs/sub-p003_task-fingertapping_nirs.snirf",
+   "subject": "p003",
+   "why": [
+    "pct_channels_flat_gt50=34.09%"
+   ]
+  },
+  {
+   "file": "sub-p003/nirs/sub-p003_task-restingstate_nirs.snirf",
+   "subject": "p003",
+   "why": [
+    "pct_channels_flat_gt50=38.64%"
+   ]
+  },
+  {
+   "file": "sub-p007/nirs/sub-p007_task-fingertapping_nirs.snirf",
+   "subject": "p007",
+   "why": [
+    "pct_channels_flat_gt50=45.45%"
+   ]
+  },
+  {
+   "file": "sub-p007/nirs/sub-p007_task-restingstate_nirs.snirf",
+   "subject": "p007",
+   "why": [
+    "pct_channels_flat_gt50=45.45%"
+   ]
+  },
+  {
+   "file": "sub-p007/nirs/sub-p007_task-walking_nirs.snirf",
+   "subject": "p007",
+   "why": [
+    "pct_channels_flat_gt50=45.45%"
+   ]
+  },
+  {
+   "file": "sub-p012/nirs/sub-p012_task-fingertapping_nirs.snirf",
+   "subject": "p012",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-p012/nirs/sub-p012_task-restingstate_nirs.snirf",
+   "subject": "p012",
+   "why": [
+    "pct_channels_flat_gt50=29.55%"
+   ]
+  },
+  {
+   "file": "sub-p016/nirs/sub-p016_task-fingertapping_nirs.snirf",
+   "subject": "p016",
+   "why": [
+    "pct_channels_flat_gt50=29.55%"
+   ]
+  },
+  {
+   "file": "sub-p016/nirs/sub-p016_task-restingstate_nirs.snirf",
+   "subject": "p016",
+   "why": [
+    "pct_channels_flat_gt50=29.55%"
+   ]
+  }
+ ],
+ "n_outlier_recordings": 10,
+ "outlier_subjects": [],
+ "channel_stats_overall": {
+  "n_channels_total": 5280,
+  "pct_channels_flat_gt50": 5.473,
+  "pct_channels_nan_gt50": 0.0,
+  "pct_channels_saturated_gt5": 0.455,
+  "sci_median_of_recordings": 0.994641,
+  "cardiac_frac_median_of_recordings": 0.214402,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [],
+ "layout_verdict": "CONSISTENT",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "task_regex": "^(finger_tapping|resting_state|walking)/",
+ "group_regex": "/(Control|PD)/",
+ "subjects_expected": 40,
+ "subjects_evidence": "20 PD and 20 Control subject folders in fNIRS_Parkinson.zip; repository description: 20 patients with Parkinson's disease and 20 age- and sex-matched healthy subjects",
+ "participants_note": [
+  "group (PD/Control) is taken from the source folder layout; control subjects are relabelled p001-p020.",
+  "The release file group_data.xlsx (not converted) holds a per-subject table (age, sex, dominant hand, height, weight, clinical scales) and a per-channel long/short-separation list."
+ ],
+ "events_note": "trial_type codes (L, R, W, F, C, S) and durations are as stored in the source SNIRF stim groups; the release gives no legend for them.",
+ "not_converted_note": "Not converted: three Homer3 processing-stream .cfg files (one per task folder), group_data.xlsx (per-subject table and channel long/short list) and group_stats.xlsx (group-level results). The 13 auxiliary channels (aux1-aux13) are kept inside each SNIRF file.",
+ "known_gaps": [
+  "Sampling rate differs between files (25, 50 or 75 Hz), also between the tasks of one subject; each file keeps its own time vector."
+ ]
+}

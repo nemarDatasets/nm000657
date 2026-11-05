@@ -1,4 +1,4 @@
-# Functional Near-Infrared Spectroscopy Reveals Delayed Hemodynamic Changes in the Primary Motor Cortex During Fine Motor Tasks and Decreased Interhemispheric Connectivity in Parkinson's Disease Patient
+# fNIRS of primary motor cortex in Parkinson's disease during finger tapping (Guevara et al. 2024)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -58,3 +58,10 @@ This dataset contains functional near-infrared spectroscopy (fNIRS) data from 20
 
 - Sampling rate differs between files (25, 50 or 75 Hz), also between the tasks of one subject; each file keeps its own time vector..
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/zenodo_11391054/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 10 outlier recordings.
+- sourcedata/paper/10.1117_1.nph.11.2.025004.pdf: open-access PDF of the paper (CC-BY).
