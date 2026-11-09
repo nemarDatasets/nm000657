@@ -31,5 +31,8 @@
       "URL": "https://zenodo.org/doi/10.5281/zenodo.11391054"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1117/1.nph.11.2.025004)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1117/1.nph.11.2.025004).",
+  "EthicsApprovals": [
+    "reviewed and approved by the Institutional Review Board (registration number 77-21)"
+  ]
 }

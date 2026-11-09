@@ -1,0 +1,393 @@
+{
+ "nm": "nm000657",
+ "written_utc": "2026-11-08T16:57:47Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000657",
+  "branch": "main",
+  "sha": "7dd47c23a5edd2b72c448532fe20fdb04c34acff",
+  "commit_date": "2026-11-05T17:02:33+00:00",
+  "commit_subject": "1.0.2: add sourcedata/ (original release, 3 files), code/ (conversion code e51079b965, review, gate), code/qc/ (units, channels), sourcedata/paper/ (OA PDF)",
+  "cloned_utc": "2026-11-08T15:35:04Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 0,
+  "doi": "10.1117/1.nph.11.2.025004",
+  "title": "Parkinson’s disease patients show delayed hemodynamic changes in primary motor cortex in fine motor tasks and decreased resting-state interhemispheric functional connectivity: a functional near-infrared spectroscopy study",
+  "source_kind": "deposit sourcedata/paper copy (PDF)",
+  "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11135928.1/PMC11135928.1.pdf",
+  "indexed_text": "text/nm000657__0.txt",
+  "kind": "paper",
+  "first_author": "Edgar Guevara",
+  "year": 2024,
+  "licence_of_this_copy": "CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.",
+  "plain_text": "text/nm000657.txt",
+  "meta": "text/nm000657.meta.json"
+ },
+ "association": {
+  "verdict": "confirmed",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "data in Zenodo record 7966830 (ref. 69, same title as the deposit's Zenodo record 11391054, a later version)",
+    "deposit": "ReferencesAndLinks https://doi.org/10.5281/zenodo.11391054 and https://doi.org/10.1117/1.nph.11.2.025004",
+    "quote": "The data supporting this study ’s findings are available in Zenodo at https://zenodo.org/record/ 7966830",
+    "location": "page 15",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11135928.1/PMC11135928.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.11.2.025004; page 15, paragraph 71 of text/nm000657__0.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "20 PD patients and 20 matched controls",
+    "deposit": "40 sub-* folders (group PD 20, Control 20), 120 snirf",
+    "quote": "in 20 PD patients and 20 controls matched for age, sex, education, and body mass index",
+    "location": "page 1",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11135928.1/PMC11135928.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.11.2.025004; page 1, paragraph 2 of text/nm000657__0.txt]"
+   },
+   {
+    "what": "task",
+    "paper": "finger tapping, 2-min walk, 6-min resting state",
+    "deposit": "TaskName fingertapping, walking, restingstate (40 each)",
+    "quote": "In addition, a two-minute walking task was carried out. Resting-state FC was also assessed.",
+    "location": "page 1",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11135928.1/PMC11135928.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.11.2.025004; page 1, paragraph 2 of text/nm000657__0.txt]"
+   },
+   {
+    "what": "device",
+    "paper": "Artinis Brite MKII, 757/843 nm, 25 Hz, 10 sources x 8 detectors, 20 long + 2 short channels",
+    "deposit": "atlas Artinis Brite; SamplingFrequency 25 (103 files), 50 (12), 75 (5); 10 sources, 8 detectors, 22 pairs; 757/843",
+    "quote": "The portable fNIRS system Brite MKII (Artinis Medical Systems BV , the Netherlands) was employed for measuring cortical brain activity in the present study.",
+    "location": "page 3",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11135928.1/PMC11135928.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.11.2.025004; page 3, paragraph 15 of text/nm000657__0.txt]"
+   },
+   {
+    "what": "authors",
+    "paper": "Edgar Guevara (first author), San Luis Potosi",
+    "deposit": "Authors: Guevara; Rivas-Ruvalcaba; Kolosovas-Machuca; Ramírez-Elías; Díaz de Leon Zapata; Ramirez-GarciaLuna; Rodriguez-Leyva"
+   },
+   {
+    "what": "dates",
+    "paper": "Neurophotonics 11(2) 2024",
+    "deposit": "Zenodo record 2024; Name '(Guevara et al. 2024)'"
+   }
+  ],
+  "note": "k 1 (Brain Spine 2024, resting-state FC) and k 2 (EXCLI 2024, ML on the resting state) reuse the same 40 participants; k 0 covers all three tasks of the deposit"
+ },
+ "fields": [
+  {
+   "fact": "device.make",
+   "deposit": null,
+   "paper": {
+    "value": "Artinis",
+    "quote": "The portable fNIRS system Brite MKII (Artinis Medical Systems BV , the Netherlands)",
+    "location": "page 3",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11135928.1/PMC11135928.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.11.2.025004; page 3, paragraph 15 of text/nm000657__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.model",
+   "deposit": null,
+   "paper": {
+    "value": "Brite MKII",
+    "quote": "The portable fNIRS system Brite MKII (Artinis Medical Systems BV , the Netherlands)",
+    "location": "page 3",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11135928.1/PMC11135928.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.11.2.025004; page 3, paragraph 15 of text/nm000657__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.wavelengths_nm",
+   "deposit": {
+    "value": [
+     757,
+     843
+    ],
+    "file": "sub-PD01/nirs/sub-PD01_task-fingertapping_channels.tsv (wavelength_nominal column)"
+   },
+   "paper": {
+    "value": [
+     757,
+     843
+    ],
+    "quote": "This system employs 10 dual-wavelength light-emitting diodes (LEDs) centered at 757 and 843 nm, with a sampling frequency of 25 Hz",
+    "location": "page 3",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11135928.1/PMC11135928.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.11.2.025004; page 3, paragraph 15 of text/nm000657__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "device.sampling_rate_hz",
+   "deposit": {
+    "value": [
+     25.0,
+     50.0,
+     75.0002
+    ],
+    "file": "sub-PD01/nirs/sub-PD01_task-fingertapping_nirs.json (SamplingFrequency; 3 distinct value(s) over 120 sidecars)"
+   },
+   "paper": {
+    "value": 25,
+    "quote": "This system employs 10 dual-wavelength light-emitting diodes (LEDs) centered at 757 and 843 nm, with a sampling frequency of 25 Hz",
+    "location": "page 3",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11135928.1/PMC11135928.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.11.2.025004; page 3, paragraph 15 of text/nm000657__0.txt]"
+   },
+   "verdict": "agree",
+   "note": "deposit files are 25, 50 or 75 Hz"
+  },
+  {
+   "fact": "placement.n_sources",
+   "deposit": {
+    "value": 10,
+    "file": "sub-PD01/nirs/sub-PD01_task-fingertapping_nirs.json (NIRSSourceOptodeCount; 1 distinct value(s) over 120 sidecars)"
+   },
+   "paper": {
+    "value": 10,
+    "quote": "There were eight detectors and 10 near-infrared sources; the optodes were placed 3 cm apart for the 20 long channels and 1.5 cm apart for the two short channels.",
+    "location": "page 3",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11135928.1/PMC11135928.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.11.2.025004; page 3, paragraph 15 of text/nm000657__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_detectors",
+   "deposit": {
+    "value": 8,
+    "file": "sub-PD01/nirs/sub-PD01_task-fingertapping_nirs.json (NIRSDetectorOptodeCount; 1 distinct value(s) over 120 sidecars)"
+   },
+   "paper": {
+    "value": 8,
+    "quote": "There were eight detectors and 10 near-infrared sources; the optodes were placed 3 cm apart for the 20 long channels and 1.5 cm apart for the two short channels.",
+    "location": "page 3",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11135928.1/PMC11135928.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.11.2.025004; page 3, paragraph 15 of text/nm000657__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_channels",
+   "deposit": {
+    "value": 22,
+    "file": "sub-PD01/nirs/sub-PD01_task-fingertapping_channels.tsv and the other *_channels.tsv (distinct source-detector pairs per file)"
+   },
+   "paper": {
+    "value": 20,
+    "quote": "There were eight detectors and 10 near-infrared sources; the optodes were placed 3 cm apart for the 20 long channels and 1.5 cm apart for the two short channels.",
+    "location": "page 3",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11135928.1/PMC11135928.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.11.2.025004; page 3, paragraph 15 of text/nm000657__0.txt]"
+   },
+   "verdict": "disagree",
+   "note": "20 long (10 per hemisphere) + 2 short"
+  },
+  {
+   "fact": "placement.sd_distance_mm",
+   "deposit": null,
+   "paper": {
+    "value": 30,
+    "quote": "the optodes were placed 3 cm apart for the 20 long channels and 1.5 cm apart for the two short channels",
+    "location": "page 3",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11135928.1/PMC11135928.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.11.2.025004; page 3, paragraph 15 of text/nm000657__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.holder",
+   "deposit": null,
+   "paper": {
+    "value": "black neoprene head cap (54-60 cm sizes)",
+    "quote": "Participants in the study were outfitted with a black neoprene head cap, with sizes varying between 54 and 60 cm",
+    "location": "page 3",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11135928.1/PMC11135928.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.11.2.025004; page 3, paragraph 15 of text/nm000657__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.regions",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "bilateral motor cortex",
+     "primary motor cortex"
+    ],
+    "quote": "across bilateral motor regions of the brain || We used fNIRS to measure the hemodynamic changes in the primary motor cortex elicited by a finger-tapping task",
+    "location": "page 4 ; page 1",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11135928.1/PMC11135928.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.11.2.025004; page 4, paragraph 17 of text/nm000657__0.txt] ; https://pmc-oa-opendata.s3.amazonaws.com/PMC11135928.1/PMC11135928.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.11.2.025004; page 1, paragraph 2 of text/nm000657__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.digitized",
+   "deposit": {
+    "value": "optode coordinates present",
+    "file": "sub-PD01/nirs/sub-PD01_optodes.tsv"
+   },
+   "paper": {
+    "value": "yes",
+    "quote": "A three-dimensional digitizer (Patriot, Polhemus Inc., Colchester, V ermont, United States) was used to record the position.",
+    "location": "page 3",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11135928.1/PMC11135928.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.11.2.025004; page 3, paragraph 15 of text/nm000657__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.digitizer",
+   "deposit": null,
+   "paper": {
+    "value": "Polhemus Patriot",
+    "quote": "A three-dimensional digitizer (Patriot, Polhemus Inc., Colchester, V ermont, United States) was used to record the position.",
+    "location": "page 3",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11135928.1/PMC11135928.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.11.2.025004; page 3, paragraph 15 of text/nm000657__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.short_separation",
+   "deposit": null,
+   "paper": {
+    "value": "yes",
+    "quote": "the two short channels were used to minimize the effects of superficial hemodynamics",
+    "location": "page 4",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11135928.1/PMC11135928.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.11.2.025004; page 4, paragraph 17 of text/nm000657__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.n_short",
+   "deposit": null,
+   "paper": {
+    "value": 2,
+    "quote": "the optodes were placed 3 cm apart for the 20 long channels and 1.5 cm apart for the two short channels",
+    "location": "page 3",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11135928.1/PMC11135928.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.11.2.025004; page 3, paragraph 15 of text/nm000657__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.short_distance_mm",
+   "deposit": null,
+   "paper": {
+    "value": 15,
+    "quote": "the optodes were placed 3 cm apart for the 20 long channels and 1.5 cm apart for the two short channels",
+    "location": "page 3",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11135928.1/PMC11135928.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.11.2.025004; page 3, paragraph 15 of text/nm000657__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "figure captions of k 1 and k 2 say SSC = 10 mm; see conflicts"
+  },
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 40,
+    "file": "sub-* folders (40); participants.tsv rows 40"
+   },
+   "paper": {
+    "value": 40,
+    "quote": "in 20 PD patients and 20 controls matched for age, sex, education, and body mass index",
+    "location": "page 1",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11135928.1/PMC11135928.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.11.2.025004; page 1, paragraph 2 of text/nm000657__0.txt]"
+   },
+   "verdict": "agree",
+   "note": "20 Parkinson's disease patients + 20 healthy controls"
+  },
+  {
+   "fact": "participants.age_mean",
+   "deposit": null,
+   "paper": {
+    "value": {
+     "PD": 69.9,
+     "controls": 65.6
+    },
+    "quote": "PD group Control group p-Value Age (years) 69.9 (10.1) 65.6 (9.9) 0.23",
+    "location": "page 7",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11135928.1/PMC11135928.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.11.2.025004; page 7, paragraph 33 of text/nm000657__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "Table 1, mean (SD)"
+  },
+  {
+   "fact": "participants.age_sd",
+   "deposit": null,
+   "paper": {
+    "value": {
+     "PD": 10.1,
+     "controls": 9.9
+    },
+    "quote": "PD group Control group p-Value Age (years) 69.9 (10.1) 65.6 (9.9) 0.23",
+    "location": "page 7",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11135928.1/PMC11135928.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.11.2.025004; page 7, paragraph 33 of text/nm000657__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.age_unit",
+   "deposit": null,
+   "paper": {
+    "value": "years",
+    "quote": "PD group Control group p-Value Age (years) 69.9 (10.1) 65.6 (9.9) 0.23",
+    "location": "page 7",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11135928.1/PMC11135928.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.11.2.025004; page 7, paragraph 33 of text/nm000657__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.population",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "patients: Parkinson's disease",
+     "adults (age- and sex-matched healthy controls)"
+    ],
+    "quote": "Twenty patients were enrolled in our clinic and were diagnosed according to the criteria of the United Kingdom PD Society Brain Bank. || The control group was composed of 20 age- and sex-matched healthy participants without movement disorders.",
+    "location": "page 3",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11135928.1/PMC11135928.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.11.2.025004; page 3, paragraph 14 of text/nm000657__0.txt] ; https://pmc-oa-opendata.s3.amazonaws.com/PMC11135928.1/PMC11135928.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.11.2.025004; page 3, paragraph 15 of text/nm000657__0.txt]"
+   },
+   "verdict": "fill"
+  }
+ ],
+ "ethics": {
+  "committee": {
+   "value": "Institutional Review Board (Central Hospital 'Dr. Ignacio Morones Prieto', Mexico)",
+   "quote": "reviewed and approved by the Institutional Review Board (registration number 77-21)",
+   "location": "page 3",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11135928.1/PMC11135928.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.11.2.025004; page 3, paragraph 14 of text/nm000657__0.txt]"
+  },
+  "protocol_number": {
+   "value": "77-21",
+   "quote": "reviewed and approved by the Institutional Review Board (registration number 77-21)",
+   "location": "page 3",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11135928.1/PMC11135928.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.11.2.025004; page 3, paragraph 14 of text/nm000657__0.txt]"
+  },
+  "consent": {
+   "value": "signed informed consent from all participants",
+   "quote": "Before testing, all participants provided signed informed consent.",
+   "location": "page 3",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11135928.1/PMC11135928.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.11.2.025004; page 3, paragraph 14 of text/nm000657__0.txt]"
+  }
+ },
+ "name_check": {
+  "name": "fNIRS of primary motor cortex in Parkinson's disease during finger tapping (Guevara et al. 2024)",
+  "parsed": {
+   "surname": "Guevara",
+   "year": 2024
+  },
+  "document_first_author": "Edgar Guevara",
+  "document_year": 2024,
+  "mismatches": []
+ },
+ "tdm_only_documents": {
+  "k": [
+   1
+  ],
+  "note": "text obtained through a publisher text-mining API: for matching only; the text never leaves the facts lane; quotes from it are capped at 200 characters and carry tdm_only: true"
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC-BY",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "none",
+   "why": "no placement facts"
+  },
+  "cap_rule": "no cap manufacturer/model named"
+ }
+}
