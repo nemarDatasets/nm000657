@@ -376,10 +376,10 @@
   "k": [
    1
   ],
-  "note": "text obtained through a publisher text-mining API: for matching only; the text never leaves the facts lane; quotes from it are capped at 200 characters and carry tdm_only: true"
+  "note": "text obtained through a publisher text-mining API: for matching only; the text is never shared; quotes from it are capped at 200 characters and carry tdm_only: true"
  },
  "_paperenrich": {
-  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "written_by": "enrichment pipeline (paper/report match)",
   "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
   "withheld_paths": [],
   "copy_licence": "CC-BY",

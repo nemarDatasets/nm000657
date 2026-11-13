@@ -2,7 +2,7 @@
 
 - Paper: Edgar Guevara (first author) (2024). Parkinson’s disease patients show delayed hemodynamic changes in primary motor cortex in fine motor tasks and decreased resting-state interhemispheric functional connectivity: a functional near-infrared spectroscopy study. Neurophotonics. https://doi.org/10.1117/1.nph.11.2.025004
 - Association: confirmed (data statement: data in Zenodo record 7966830 (ref. 69, same title as the deposit's Zenodo record 11391054, a later version) / deposit ReferencesAndLinks https: [...]; N: 20 PD patients and 20 matched controls / deposit 40 sub-* folders (group PD 20, Control 20), 120 snirf; task: finger tapping, 2-min walk, 6-min resting state / deposit TaskName fingertapping, walking, restingstate (40 each); device: Artinis Brite MKII, 757/843 nm, 25 Hz, 10 sources x 8 detectors, 20 long + 2 short channels / deposit atlas Artinis Brite; SamplingFrequency 25 (103 fil [...]; authors: Edgar Guevara (first author), San Luis Potosi / deposit Authors: Guevara; Rivas-Ruvalcaba; Kolosovas-Machuca; Ramírez-Elías; Díaz de Leon Zapata; Ramir [...]).
-- Match made by the facts lane against commit 7dd47c23a5edd2b72c448532fe20fdb04c34acff; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 7dd47c23a5ed of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
