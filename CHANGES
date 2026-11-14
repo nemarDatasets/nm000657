@@ -1,3 +1,6 @@
+1.0.7
+  - Funding added: funders and grant numbers as printed in the associated paper (doi:10.1117/1.nph.11.2.025004)
+
 1.0.6
   - Name changed to "Motor cortex fNIRS during tapping, walking and rest in Parkinson's disease and healthy controls (Guevara et al. 2024)" (was "fNIRS of primary motor cortex in Parkinson's disease during finger tapping (Guevara et al. 2024)"); README title updated to match
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
