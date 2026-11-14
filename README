@@ -1,4 +1,6 @@
-# fNIRS of primary motor cortex in Parkinson's disease during finger tapping (Guevara et al. 2024)
+# Motor cortex fNIRS during tapping, walking and rest in Parkinson's disease and healthy controls (Guevara et al. 2024)
+
+[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1117%2F1.nph.11.2.025004-blue)](https://doi.org/10.1117/1.nph.11.2.025004)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
