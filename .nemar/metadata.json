@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS of primary motor cortex in Parkinson's disease during finger tapping (Guevara et al. 2024)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of the primary motor cortex from 20 patients with Parkinson's disease and 20 age- and sex-matched healthy controls. Three tasks were recorded: finger tapping, a 2-minute walk, and 6-minute resting state. The data are provided in BIDS-NIRS format (SNIRF) and support analysis of hemodynamic responses and interhemispheric functional connectivity in Parkinson's disease.",
-  "methods_description": "Recordings were acquired with an Artinis Brite MKII continuous-wave fNIRS system (757 and 843 nm, 10 sources and 8 detectors, 20 long and 2 short-separation channels, typically 25 Hz) during finger tapping, walking and resting-state tasks. Raw CW intensity data were converted to BIDS-NIRS without filtering or resampling.",
+  "title": "Motor cortex fNIRS during tapping, walking and rest in Parkinson's disease and healthy controls (Guevara et al. 2024)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of the motor cortex from 20 patients with Parkinson's disease and 20 age- and sex-matched healthy controls. Data were collected during a finger-tapping task, a 2-minute walking task, and a 6-minute resting-state session. The dataset supports analysis of hemodynamic response timing and interhemispheric functional connectivity in Parkinson's disease.",
+  "methods_description": "fNIRS was recorded with an Artinis Brite MKII system at 757 and 843 nm, using 10 sources and 8 detectors (20 long and 2 short-separation channels). Sampling rates were mostly 25 Hz, and some files used 50 or 75 Hz. Tasks were finger tapping, walking and resting state. The raw continuous-wave intensity data are stored in SNIRF format and organized according to BIDS-NIRS.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -82,15 +82,13 @@
       "term": "finger tapping"
     },
     {
-      "term": "functional connectivity"
+      "term": "walking"
     },
     {
-      "term": "resting state"
+      "term": "resting-state functional connectivity"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -136,5 +134,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "ebf80f0d7d7e9502096e4061baf62c96c09484b7cd5a3bf127ce920ab393ef0b"
+  "source_hash": "3ea7b9f0c20f5b01397d4e363f6ba40b05873506a817248ff6643a787fd823bf"
 }
