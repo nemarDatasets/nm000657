@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Motor cortex fNIRS during tapping, walking and rest in Parkinson's disease and healthy controls (Guevara et al. 2024)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings over the motor cortex from 20 patients with Parkinson's disease and 20 age- and sex-matched healthy controls. Participants performed a finger-tapping task, a 2-minute walking task, and a 6-minute resting-state recording. The data are provided in BIDS-NIRS format (SNIRF) as raw continuous-wave intensity at two wavelengths, to study delayed hemodynamic responses and interhemispheric connectivity in Parkinson's disease.",
-  "methods_description": "Recordings were acquired with an Artinis Brite MKII fNIRS system (757 and 843 nm; 10 sources and 8 detectors, 20 long and 2 short channels) over the motor cortex, mostly at 25 Hz. Tasks were finger tapping, walking and resting state. Raw CW intensity signals were converted to BIDS-NIRS without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings over the motor cortex from 20 patients with Parkinson's disease and 20 age- and sex-matched healthy controls. Participants performed three tasks: a 10-second finger-tapping task, a 2-minute walking task, and a 6-minute resting-state recording. Data were acquired with an Artinis Brite MKII system at 757 and 843 nm and are provided in BIDS-NIRS format (SNIRF).",
+  "methods_description": "Continuous-wave fNIRS was recorded with an Artinis Brite MKII device (757/843 nm, 10 sources and 8 detectors, 20 long and 2 short channels, mostly 25 Hz sampling). Tasks were finger tapping, 2-minute walking and 6-minute resting state. Raw CW intensity data were converted to SNIRF/BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -83,10 +83,7 @@
       "term": "walking"
     },
     {
-      "term": "resting-state functional connectivity"
-    },
-    {
-      "term": "hemodynamic response"
+      "term": "resting state"
     }
   ],
   "related_identifiers": [
@@ -142,5 +139,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "80e832d30d1acf565488f119f66c826801df8c2eb31ec8964cc0fc0d72ee61e0"
+  "source_hash": "89f98fb74ba4bd1735415b5897ee262279d8d27fab57e03e9f170a3f2e05bf9a"
 }
