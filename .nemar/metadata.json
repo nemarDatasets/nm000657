@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Motor cortex fNIRS during tapping, walking and rest in Parkinson's disease and healthy controls (Guevara et al. 2024)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings over the motor cortex from 20 patients with Parkinson's disease and 20 age- and sex-matched healthy controls. Participants performed a finger-tapping task, a 2-minute walking task, and a 6-minute resting-state recording. The data are organized in BIDS-NIRS (SNIRF) format and support studies of hemodynamic delays and interhemispheric functional connectivity in Parkinson's disease.",
-  "methods_description": "Recordings were acquired with an Artinis Brite MKII system (757 and 843 nm, 10 sources and 8 detectors, 20 long and 2 short channels) using continuous-wave raw intensity. Tasks were finger tapping, walking, and resting state. Sampling rates were 25, 50 or 75 Hz depending on the file. The files were converted to BIDS-NIRS without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings over the motor cortex from 20 patients with Parkinson's disease and 20 age- and sex-matched healthy controls. Participants performed a finger-tapping task, a 2-minute walking task, and a 6-minute resting-state recording. The data are provided in BIDS-NIRS format (SNIRF) as raw continuous-wave intensity at two wavelengths, to study delayed hemodynamic responses and interhemispheric connectivity in Parkinson's disease.",
+  "methods_description": "Recordings were acquired with an Artinis Brite MKII fNIRS system (757 and 843 nm; 10 sources and 8 detectors, 20 long and 2 short channels) over the motor cortex, mostly at 25 Hz. Tasks were finger tapping, walking and resting state. Raw CW intensity signals were converted to BIDS-NIRS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -74,9 +74,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
     },
     {
-      "term": "Motor Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+      "term": "motor cortex"
     },
     {
       "term": "finger tapping"
@@ -88,9 +86,7 @@
       "term": "resting-state functional connectivity"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "hemodynamic response"
     }
   ],
   "related_identifiers": [
@@ -115,6 +111,16 @@
       "relation_type": "IsDescribedBy"
     }
   ],
+  "funding_references": [
+    {
+      "funder_name": "IxM CONAHCYT",
+      "award_number": "528"
+    },
+    {
+      "funder_name": "Frontier Science",
+      "award_number": "20884"
+    }
+  ],
   "resource_type_general": "Dataset",
   "resource_type_specific": "fNIRS Dataset",
   "modalities": [
@@ -136,15 +142,5 @@
     ".xlsx",
     ".zip"
   ],
-  "funding_references": [
-    {
-      "funder_name": "IxM CONAHCYT",
-      "award_number": "528"
-    },
-    {
-      "funder_name": "Frontier Science",
-      "award_number": "20884"
-    }
-  ],
-  "source_hash": "e142bc4a3a6d8af26d96a9341d997109e82c6a3cbd535296ea64f50b75997810"
+  "source_hash": "80e832d30d1acf565488f119f66c826801df8c2eb31ec8964cc0fc0d72ee61e0"
 }
