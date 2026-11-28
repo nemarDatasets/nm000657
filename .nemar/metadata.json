@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Functional Near-Infrared Spectroscopy Reveals Delayed Hemodynamic Changes in the Primary Motor Cortex During Fine Motor Tasks and Decreased Interhemispheric Connectivity in Parkinson's Disease Patient",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings over the motor cortex from 20 patients with Parkinson's disease and 20 age- and sex-matched healthy controls. Data cover a finger-tapping task, a 2-minute walking task, and a 6-minute resting-state session. The dataset supports study of delayed hemodynamic responses in primary motor cortex and reduced interhemispheric functional connectivity in Parkinson's disease. This copy is converted to BIDS-NIRS (SNIRF format).",
-  "methods_description": "Recordings were acquired with an Artinis Brite MKII system (757 and 843 nm, 10 sources and 8 detectors, 20 long and 2 short channels, typically 25 Hz). Tasks were finger tapping, a 2-minute walk, and 6-minute resting state. Raw continuous-wave intensity data were converted to BIDS-NIRS without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 20 patients with Parkinson's disease and 20 age- and sex-matched healthy controls over the motor cortex. Participants performed a finger-tapping task, a 2-minute walking task, and a resting-state recording. The data support analysis of delayed hemodynamic responses in primary motor cortex and reduced interhemispheric functional connectivity in Parkinson's disease. They are provided in BIDS-NIRS format (SNIRF).",
+  "methods_description": "Continuous-wave fNIRS was recorded with an Artinis Brite MKII system at 757 and 843 nm, using 10 sources and 8 detectors (20 long and 2 short channels). The tasks were finger tapping, a 2-minute walk, and a 6-minute resting state. The sampling rate was mainly 25 Hz, though some files use 50 or 75 Hz. Raw CW intensity data are stored in SNIRF files with auxiliary channels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -88,7 +88,9 @@
       "term": "resting-state functional connectivity"
     },
     {
-      "term": "hemodynamic response"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -145,5 +147,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "a670360090d8b8522f5fd7a1b4feb1f0375b6c5189c4207b16c358d37e4b5d08"
+  "source_hash": "518d48307c7aa91c0c0ec2e184165aa8859074ec3494872bc62d6006c8c1c23b"
 }
