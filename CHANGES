@@ -1,3 +1,5 @@
+1.0.12 2026-11-28
+  - README: measured overlap with nm000674 documented (40 of 120 recordings); pair list added as code/shared_recordings_nm000674.tsv. No data file changed.
 1.0.11
   - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
