@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Functional Near-Infrared Spectroscopy Reveals Delayed Hemodynamic Changes in the Primary Motor Cortex During Fine Motor Tasks and Decreased Interhemispheric Connectivity in Parkinson's Disease Patient",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 20 patients with Parkinson's disease and 20 age- and sex-matched healthy controls over the motor cortex. Participants performed a finger-tapping task, a 2-minute walking task, and a resting-state recording. The data support analysis of delayed hemodynamic responses in primary motor cortex and reduced interhemispheric functional connectivity in Parkinson's disease. They are provided in BIDS-NIRS format (SNIRF).",
-  "methods_description": "Continuous-wave fNIRS was recorded with an Artinis Brite MKII system at 757 and 843 nm, using 10 sources and 8 detectors (20 long and 2 short channels). The tasks were finger tapping, a 2-minute walk, and a 6-minute resting state. The sampling rate was mainly 25 Hz, though some files use 50 or 75 Hz. Raw CW intensity data are stored in SNIRF files with auxiliary channels.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings over the motor cortex from 20 patients with Parkinson's disease and 20 age- and sex-matched healthy controls. Recordings cover a finger-tapping task, a 2-minute walking task, and a 6-minute resting-state session. It supports investigation of hemodynamic delays in primary motor cortex and of interhemispheric functional connectivity in Parkinson's disease. The data are converted to BIDS-NIRS (SNIRF) from the original Zenodo release.",
+  "methods_description": "Data were acquired with an Artinis Brite MKII fNIRS system (757 and 843 nm wavelengths, 10 sources and 8 detectors, 20 long and 2 short-separation channels, typically 25 Hz sampling) during finger tapping, walking, and resting state. Raw continuous-wave intensity was stored in SNIRF files, with the 13 auxiliary channels kept inside each file.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -147,5 +147,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "518d48307c7aa91c0c0ec2e184165aa8859074ec3494872bc62d6006c8c1c23b"
+  "source_hash": "00f0eb8f15c0e1af55c9274fb905bd2a826362f8629beb3f26fbb85370688e7e"
 }
