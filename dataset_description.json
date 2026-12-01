@@ -27,7 +27,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.5281/zenodo.11391054",
+      "DOI": "10.5281/zenodo.11391054",
       "URL": "https://zenodo.org/doi/10.5281/zenodo.11391054"
     }
   ],
@@ -39,5 +39,5 @@
     "IxM CONAHCYT (project 528)",
     "Frontier Science (project 20884)"
   ],
-  "Version": "1.0.13"
+  "Version": "1.0.14"
 }
