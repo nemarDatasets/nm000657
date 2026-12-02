@@ -1,3 +1,10 @@
+1.0.15 2026-12-02
+  - removed 2 auxiliary document/image/debris file(s).
+  - repaired false no-licence boilerplate for open SPDX licence.
+  - updated sourcedata provenance note in README.
+  - updated sourcedata provenance note in sourcedata/README.
+  - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
+
 1.0.14 2026-12-01
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.
