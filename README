@@ -98,3 +98,5 @@ Guevara, Edgar, Rivas-Ruvalcaba, Francisco Javier, Kolosovas-Machuca, Eleazar Sa
 ## Overlap, identical recordings and missing values (checked 2026-11-28)
 
 Each recording contains 44 channels per recording.
+
+Single-letter task/condition labels (`L`, `R`, `W`, `F`, `S`, `C`) follow the upstream Zenodo release naming convention.
