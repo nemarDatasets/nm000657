@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Functional Near-Infrared Spectroscopy Reveals Delayed Hemodynamic Changes in the Primary Motor Cortex During Fine Motor Tasks and Decreased Interhemispheric Connectivity in Parkinson's Disease Patients",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 patients with Parkinson's disease and 20 age- and sex-matched healthy controls. Data were acquired during a finger-tapping task, a 2-minute walking task, and a 6-minute resting-state session. It supports investigation of delayed hemodynamic responses in the primary motor cortex and reduced resting-state interhemispheric functional connectivity in Parkinson's disease. This copy is a BIDS-NIRS (SNIRF) conversion of the original Zenodo release.",
-  "methods_description": "Recordings were acquired with an Artinis Brite MKII continuous-wave fNIRS system (757 and 843 nm, 10 sources and 8 detectors, 20 long and 2 short channels) during finger tapping, walking, and resting-state tasks. Sampling rates varied between 25 and 75 Hz across files. The data were converted to BIDS-NIRS with signals left unmodified.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 patients with Parkinson's disease and 20 age- and sex-matched healthy controls. Recordings cover three tasks: finger tapping, 2-minute walking and 6-minute resting state. The data were acquired over the motor cortex with an Artinis Brite MKII system and are provided in BIDS-NIRS format (SNIRF). The data support analysis of delayed hemodynamic responses in primary motor cortex and reduced resting-state interhemispheric connectivity in Parkinson's disease.",
+  "methods_description": "fNIRS data were recorded with an Artinis Brite MKII device at 757 and 843 nm (10 sources, 8 detectors, 20 long and 2 short channels). Raw continuous-wave intensity was stored in SNIRF files with sampling rates of 25, 50 or 75 Hz. Tasks were finger tapping, walking and resting state. The BIDS conversion left the signals unchanged.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -79,13 +79,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
     },
     {
+      "term": "functional connectivity"
+    },
+    {
       "term": "finger tapping"
     },
     {
-      "term": "resting-state functional connectivity"
+      "term": "resting state"
     },
     {
-      "term": "walking"
+      "term": "hemodynamic response"
     }
   ],
   "related_identifiers": [
@@ -139,5 +142,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "453af5082337fe334013a299a4a7210bed93edbc9b65501a3129a6bcdac2f518"
+  "source_hash": "0881af84684e539691faf9eb709a46fc6c15ac860acdf2daff4c575b669abed0"
 }
