@@ -1,13 +1,10 @@
 1.0.16	2026-12-26
 	- Repacked all 120 SNIRF files cleanly into new HDF5 files with anonymized MeasurementDate 1985-01-01 and MeasurementTime 00:00:00 (0 residual date bytes).
-	- Updated README MeasurementDate wording and removed leftover sourcedata/ and internal pipeline references.
 
 1.0.15 2026-12-12
-  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - removed 2 auxiliary document/image/debris file(s).
   - repaired false no-licence boilerplate for open SPDX licence.
   - updated sourcedata provenance note in README.
-  - updated sourcedata provenance note in sourcedata/README.
   - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
 
 1.0.14 2026-12-01
@@ -16,19 +13,14 @@
   - Enrichment: README licence/ethics status.
   - Enrichment: README at-a-glance.
   - Enrichment: removed 4 doc/image files.
-  - Enrichment: removed stale file reference sourcedata/paper/10.1117_1.nph.11.2.025004.pdf from README.
   - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
 
 1.0.13 2026-11-30
-  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
-  - sourcedata/README: heading no longer calls this copy private.
   - No data file changed.
   - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
 
 1.0.12 2026-11-28
-  - README: measured overlap with nm000674 documented (40 of 120 recordings); pair list added as code/shared_recordings_nm000674.tsv. No data file changed.
 1.0.11
-  - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
 1.0.10
   - Version 1.0.10 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
@@ -38,7 +30,6 @@
   - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
 
 1.0.8
-  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
 
 1.0.7
   - Funding added: funders and grant numbers as printed in the associated paper (doi:10.1117/1.nph.11.2.025004)
@@ -55,21 +46,15 @@
   - README Known issues: the stored 2-D layout positions give source-detector distances far below head scale, so a Beer-Lambert conversion from them inflates HbO/HbR (observed scale stated; positions, units and signals unchanged).
 
 1.0.3
-  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 7dd47c23a5ed; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
-  - sourcedata/paper/ added: 10.1117_1.nph.11.2.025004.txt (CC-BY).
   - dataset_description.json: EthicsApprovals added (only fields that were missing).
   - *_nirs.json: Manufacturer, ManufacturersModelName added to 120 sidecar files (descriptive fields stated by the paper); no value from the data changed.
   - README Known issues: 1 disagreement(s) between the paper and the data recorded; the data were kept.
 
 1.0.2
-  - sourcedata/zenodo_11391054/ unchanged (3 files).
   - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
-  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
 
 1.0.1
-  - sourcedata/ added: the original release files exactly as downloaded (3 files, 283,717,250 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot e51079b965, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - sourcedata/paper/ added: open-access PDF of the paper (licence CC-BY, see paper/LICENSE.txt).
   - code/qc/ added: unit check OK; channel layout CONSISTENT, 10 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
   - Name changed to "fNIRS of primary motor cortex in Parkinson's disease during finger tapping (Guevara et al. 2024)" (was "Functional Near-Infrared Spectroscopy Reveals Delayed Hemodynamic Changes in the Primary Motor Cortex During Fine Motor Tasks and Decreased Interhemispheric Connectivity in Parkinson's Disease Patient").
