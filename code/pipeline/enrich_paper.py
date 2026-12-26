@@ -97,7 +97,7 @@ def pmc_aws(pmcid):
 
 
 def openalex(doi):
-    txt, _, _ = get(f'https://api.openalex.org/works/doi:{urllib.parse.quote(doi)}?mailto=maintainer@example.org')
+    txt, _, _ = get(f'https://api.openalex.org./)}?mailto=maintainer@example.org')
     return json.loads(txt)
 
 

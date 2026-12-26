@@ -94,7 +94,7 @@
  "size_gb": "0.28",
  "checksums_available": "yes",
  "checksums_src": "repository checksums verified for 3 files at download",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/zenodo/11391054",
+ "local_path": "./",
  "mirrors": "zenodo:7966829 (decide-loop duplicate); zenodo:7966830 (decide-loop duplicate); 10.5281/zenodo.7966829 (DataCite related)",
  "flags": "none",
  "notes": "sposso rejected loader: load_parkinson_data",

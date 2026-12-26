@@ -1682,7 +1682,7 @@
   {
    "file": "sub-p001/nirs/sub-p001_task-walking_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p001_task-walking.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p001_task-walking.\n\nThe search strings were:\n./",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\ngroup: Control"
    ],
@@ -1766,7 +1766,7 @@
   {
    "file": "sub-p002/nirs/sub-p002_task-walking_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p002_task-walking.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p002_task-walking.\n\nThe search strings were:\n./",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\ngroup: Control"
    ],
@@ -1849,7 +1849,7 @@
   {
    "file": "sub-p003/nirs/sub-p003_task-walking_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p003_task-walking.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p003_task-walking.\n\nThe search strings were:\n./",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\ngroup: Control"
    ],
@@ -1932,7 +1932,7 @@
   {
    "file": "sub-p004/nirs/sub-p004_task-walking_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p004_task-walking.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p004_task-walking.\n\nThe search strings were:\n./",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\ngroup: Control"
    ],
@@ -2015,7 +2015,7 @@
   {
    "file": "sub-p005/nirs/sub-p005_task-walking_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p005_task-walking.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p005_task-walking.\n\nThe search strings were:\n./",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\ngroup: Control"
    ],
@@ -2098,7 +2098,7 @@
   {
    "file": "sub-p006/nirs/sub-p006_task-walking_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p006_task-walking.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p006_task-walking.\n\nThe search strings were:\n./",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\ngroup: Control"
    ],
@@ -3235,7 +3235,7 @@
   {
    "file": "sub-p020/nirs/sub-p020_task-walking_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p020_task-walking.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190",
+    "Did not find any events.tsv associated with sub-p020_task-walking.\n\nThe search strings were:\n./",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\ngroup: Control"
    ],

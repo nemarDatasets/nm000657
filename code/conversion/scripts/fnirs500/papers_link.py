@@ -7,7 +7,7 @@
 Inputs: R5/papers/r1_repo.jsonl, r2_reverse.jsonl, r3_title.jsonl, r4_exa.jsonl (optional), R5/literature/leads.tsv,
 R5/extra/literature/leads.*.tsv (+papers.extra.jsonl), census paper_doi (gold / DataCite / text / title match),
 R5/verify/candidates.jsonl 'papers' (PMC ids from the literature harvest).
-Paper metadata: OpenAlex singleton GET /works/doi:<doi> (free; no search calls), fallback Crossref /works/<doi>,
+Paper metadata: OpenAlex singleton GET ./ (free; no search calls), fallback Crossref ./
 Europe PMC for PMID/PMCID. Full text: Europe PMC fullTextXML (PMC OA subset), else the OpenAlex best OA location
 (landing HTML or PDF through pypdf when available).
 """
@@ -24,7 +24,7 @@ from collections import Counter, defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-sys.path.insert(0, '/work/py')
+sys.path.insert(0, './')
 sys.path.insert(0, os.path.join(os.environ.get('R5', './'), 'papers', 'pylib'))  # vendored pypdf (pure python)
 from common import CACHE, STATS, WORK, http, jget, log  # noqa: E402
 from papers_lib import (CENSUS, P, R5, author_overlap, clean_doi, is_data_doi, is_preprint_doi, jl, read_rows,  # noqa: E402
@@ -135,7 +135,7 @@ OA_SELECT = 'id,doi,display_name,publication_year,type,authorships,primary_locat
 
 
 def oa_get(doi):
-    st, js, d = jget(f'https://api.openalex.org/works/doi:{urllib.parse.quote(doi, safe="/")}?select={OA_SELECT}&mailto={MAILTO}', interval=0.15)
+    st, js, d = jget(f'https://api.openalex.org./ safe="/")}?select={OA_SELECT}&mailto={MAILTO}', interval=0.15)
     return js if st == 200 and js and js.get('id') else None
 
 
@@ -147,7 +147,7 @@ def epmc_one(q):
 
 
 def crossref_get(doi):
-    st, js, _ = jget(f'https://api.crossref.org/works/{urllib.parse.quote(doi, safe="/")}?mailto={MAILTO}')
+    st, js, _ = jget(f'https://api.crossref.org./ safe="/")}?mailto={MAILTO}')
     return (js or {}).get('message') if st == 200 else None
 
 
@@ -162,7 +162,7 @@ def resolve(key, hint):
     elif kind == 'pmid':
         rec['pmid'] = val
     if kind == 'title':
-        st, js, _ = jget('https://api.crossref.org/works?rows=3&mailto=' + MAILTO + '&select=DOI,title&query.bibliographic=' + urllib.parse.quote(val))
+        st, js, _ = jget('https://api.crossref.org./' + MAILTO + '&select=DOI,title&query.bibliographic=' + urllib.parse.quote(val))
         for it in ((js or {}).get('message') or {}).get('items') or []:
             if title_sim(val, ' '.join(it.get('title') or [])) >= 0.9:
                 rec['doi'] = clean_doi(it.get('DOI'))
