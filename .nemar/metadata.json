@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Functional Near-Infrared Spectroscopy Reveals Delayed Hemodynamic Changes in the Primary Motor Cortex During Fine Motor Tasks and Decreased Interhemispheric Connectivity in Parkinson's Disease Patients",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 20 patients with Parkinson's disease and 20 age- and sex-matched healthy controls. Data cover three tasks: finger tapping, a 2-minute walk, and a 6-minute resting state. They were recorded over motor regions with an Artinis Brite MKII system, to examine delayed hemodynamic responses in primary motor cortex and reduced interhemispheric functional connectivity in Parkinson's disease. This copy is a BIDS-NIRS (SNIRF) conversion of the original Zenodo release.",
-  "methods_description": "Continuous-wave fNIRS was recorded with an Artinis Brite MKII (757 and 843 nm, 10 sources and 8 detectors, 20 long and 2 short channels). Sampling rates were 25, 50 or 75 Hz depending on the file. Tasks were finger tapping, walking and resting state. Raw CW intensity was stored in SNIRF files and converted to BIDS without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 patients with Parkinson's disease and 20 age- and sex-matched healthy controls. Data were acquired during a finger-tapping task, a 2-minute walking task, and a 6-minute resting-state session. It supports investigation of delayed hemodynamic responses in the primary motor cortex and reduced resting-state interhemispheric functional connectivity in Parkinson's disease. This copy is a BIDS-NIRS (SNIRF) conversion of the original Zenodo release.",
+  "methods_description": "Recordings were acquired with an Artinis Brite MKII continuous-wave fNIRS system (757 and 843 nm, 10 sources and 8 detectors, 20 long and 2 short channels) during finger tapping, walking, and resting-state tasks. Sampling rates varied between 25 and 75 Hz across files. The data were converted to BIDS-NIRS with signals left unmodified.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -85,7 +85,7 @@
       "term": "resting-state functional connectivity"
     },
     {
-      "term": "hemodynamic response"
+      "term": "walking"
     }
   ],
   "related_identifiers": [
@@ -139,5 +139,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "77afa5f4bac4579e0c457412c116381cdb3d8a1829a49cc215eb51dac77d94a4"
+  "source_hash": "453af5082337fe334013a299a4a7210bed93edbc9b65501a3129a6bcdac2f518"
 }
