@@ -1,6 +1,5 @@
 # Functional Near-Infrared Spectroscopy Reveals Delayed Hemodynamic Changes in the Primary Motor Cortex During Fine Motor Tasks and Decreased Interhemispheric Connectivity in Parkinson's Disease Patient
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1117%2F1.nph.11.2.025004-blue)](https://doi.org/10.1117/1.nph.11.2.025004)
 
@@ -58,7 +57,6 @@ Guevara, Edgar, Rivas-Ruvalcaba, Francisco Javier, Kolosovas-Machuca, Eleazar Sa
 ## Conversion
 
 - SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 120 of 120 converted files open with mne.io.read_raw_snirf (MNE-Python).
 
@@ -79,8 +77,6 @@ Guevara, Edgar, Rivas-Ruvalcaba, Francisco Javier, Kolosovas-Machuca, Eleazar Sa
 
 ## Source data, code and quality checks (version 1.0.2)
 
-- sourcedata/zenodo_11391054/: the original release files original data archive (auxiliary document/image files removed) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 10 outlier recordings.
 
@@ -88,7 +84,6 @@ Guevara, Edgar, Rivas-Ruvalcaba, Francisco Javier, Kolosovas-Machuca, Eleazar Sa
 
 - Paper: Edgar Guevara (first author) (2024). Parkinson’s disease patients show delayed hemodynamic changes in primary motor cortex in fine motor tasks and decreased resting-state interhemispheric functional connectivity: a functional near-infrared spectroscopy study. Neurophotonics. https://doi.org/10.1117/1.nph.11.2.025004
 - Association with this dataset: confirmed (data statement: data in Zenodo record 7966830 (ref. 69, same title as the deposit's Zenodo record 11391054, a later version) / deposit ReferencesAndLinks https: [...]; N: 20 PD patients and 20 matched controls / deposit 40 sub-* folders (group PD 20, Control 20), 120 snirf; task: finger tapping, 2-min walk, 6-min resting state / deposit TaskName fingertapping, walking, restingstate (40 each); device: Artinis Brite MKII, 757/843 nm, 25 Hz, 10 sources x 8 detectors, 20 long + 2 short channels / deposit atlas Artinis Brite; SamplingFrequency 25 (103 fil [...]; authors: Edgar Guevara (first author), San Luis Potosi / deposit Authors: Guevara; Rivas-Ruvalcaba; Kolosovas-Machuca; Ramírez-Elías; Díaz de Leon Zapata; Ramir [...]).
-- Checked against this deposit at commit 7dd47c23a5ed (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Agrees (6): device.wavelengths_nm (757, 843); device.sampling_rate_hz (25); placement.n_sources (10); placement.n_detectors (8); placement.digitized (yes); participants.n (40).
 - Filled in from the paper (3): Manufacturer = Artinis in *_nirs.json (120 files) (doi:10.1117/1.nph.11.2.025004, page 3, paragraph 15); ManufacturersModelName = Brite MKII in *_nirs.json (120 files) (doi:10.1117/1.nph.11.2.025004, page 3, paragraph 15); EthicsApprovals = reviewed and approved by the Institutional Review Board (registration number 77-21) in dataset_description.json (doi:10.1117/1.nph.11.2.025004, page 3, paragraph 14).
 - Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (11): placement.sd_distance_mm (30); placement.holder (black neoprene head cap (54-60 cm sizes)); placement.regions (bilateral motor cortex, primary motor cortex); placement.digitizer (Polhemus Patriot); device.short_separation (yes); device.n_short (2); device.short_distance_mm (15); participants.age_mean (PD: 69.9; controls: 65.6); participants.age_sd (PD: 10.1; controls: 9.9); participants.age_unit (years); participants.population (patients: Parkinson's disease, adults (age- and sex-matched healthy controls)).
