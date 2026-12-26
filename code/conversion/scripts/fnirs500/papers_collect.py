@@ -475,14 +475,14 @@ def reverse_strings(r, side):
         ss.add(f'dandiarchive.org/dandiset/{key}')
     elif rep == 'nitrc':
         ss.add(f'nitrc.org/frs/?group_id={key}')
-        ss.add(f'nitrc.org/projects/')  # too generic: dropped below
+        ss.add(f'nitrc.org./')  # too generic: dropped below
     elif rep == 'kaggle':
         ss.add(f'kaggle.com/datasets/{key}')
     elif rep == 'gin':
         ss.add(f'gin.g-node.org/{key}')
     elif rep == 'url':
         ss.add(key.rstrip('/'))
-    ss = {s for s in ss if len(s) > 8 and not s.endswith('/projects/')}
+    ss = {s for s in ss if len(s) > 8 and not s.endswith('./')}
     # drop doi versions that are just the record id duplicates
     return sorted(ss)
 
