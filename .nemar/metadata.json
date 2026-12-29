@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Functional Near-Infrared Spectroscopy Reveals Delayed Hemodynamic Changes in the Primary Motor Cortex During Fine Motor Tasks and Decreased Interhemispheric Connectivity in Parkinson's Disease Patients",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 patients with Parkinson's disease and 20 age- and sex-matched healthy controls. Participants completed a 10-second finger-tapping task, a 2-minute walking task, and a 6-minute resting-state recording. The data were collected to study delayed hemodynamic responses in the primary motor cortex and reduced interhemispheric functional connectivity in Parkinson's disease. This is a BIDS-NIRS (SNIRF) conversion of a public Zenodo release.",
-  "methods_description": "Recordings were acquired with an Artinis Brite MKII fNIRS system (10 sources, 8 detectors, 22 channels including 2 short-separation channels) at wavelengths of 757 and 843 nm. Sampling rates were 25, 50 or 75 Hz depending on the file. Tasks were finger tapping, a 2-minute walk, and a 6-minute resting state. Raw continuous-wave intensity data are stored in SNIRF format.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 patients with Parkinson's disease and 20 age- and sex-matched healthy controls. Participants performed a 10-second finger-tapping task, a 2-minute walking task, and a 6-minute resting-state recording. The data support analysis of delayed hemodynamic responses in primary motor cortex and reduced interhemispheric functional connectivity in Parkinson's disease. This is a BIDS-NIRS (SNIRF) conversion of a public Zenodo release.",
+  "methods_description": "Data were recorded with an Artinis Brite MKII continuous-wave fNIRS system at 757 and 843 nm, using 10 sources and 8 detectors (22 channels, including short-separation channels). Sampling rates were 25, 50 or 75 Hz. Tasks were finger tapping, a 2-minute walk and 6-minute resting state. Files are raw CW intensity in SNIRF format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -79,11 +79,6 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "finger tapping"
     },
     {
@@ -131,7 +126,7 @@
     "nirs"
   ],
   "sizes": [
-    "1.50 GB (244 files)"
+    "763 MB (121 files)"
   ],
   "formats": [
     ".html",
@@ -144,5 +139,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "c9c69d2b290edeb6b328bb4bdb56c258333eec7e80c4e3d802db63e18f100de9"
+  "source_hash": "0793d764a902c42ce67ecc0a564490fd6b7e11f8a0cf11fadd47d4205b165b4a"
 }
