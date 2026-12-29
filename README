@@ -95,9 +95,19 @@ Guevara, Edgar, Rivas-Ruvalcaba, Francisco Javier, Kolosovas-Machuca, Eleazar Sa
 - Paper/report check, placement.n_channels: the paper states 20 (doi:10.1117/1.nph.11.2.025004, page 3, paragraph 15); the deposited data show 22 (match note: 20 long (10 per hemisphere) + 2 short). The data were kept as released (raw data are the reference).
 - Source-detector distances (OmniNIRS deposit check, 2026-11-12): the optode positions in the SNIRF files are the flat 2-D probe layout of the source files (see Optode positions); with their LengthUnit (mm) they give a source-detector distance of 3 mm in all 120 recordings. A modified Beer-Lambert conversion that takes the distance from these positions scales HbO/HbR by the ratio of the true to the stored distance (about 10 for optodes 30 mm apart): with the stored distances (MNE-Python 1.13: optical_density, then beer_lambert_law with ppf 6; 0.01 Hz high-pass) the median per-channel HbO SD is 234 µM in those recordings. Use the source-detector distance of the release or paper instead. Positions, units and signals are kept as released.
 
+## Channel status
+
+36 channel rows are marked `bad` in `*_channels.tsv`, because they carry no usable signal for at least half of the recording. The signals are unchanged.
+
+- Constant value: `S3_D2` and `S6_D5` at both wavelengths and `S4_D4` and `S8_D5` at 757 nm in the three recordings of `sub-p007`; `S7_D5` at both wavelengths in the three recordings of `sub-p009`.
+- Saturated: `S7_D5` and `S10_D8` at both wavelengths in the finger-tapping and resting-state recordings of `sub-p013`. In the walking recording they are normal.
+- Almost no light and no heartbeat: `S9_D8` at 757 nm (resting state, walking) and `S4_D4` at 843 nm (finger tapping, walking) of `sub-p007`. In the third recording each shows a weak heartbeat and stays `good`, but is just as dark.
+
+252 more channel rows in 48 recordings repeat the previous value in more than half of the samples, because the light is recorded in coarse steps. They stay `good`.
+
 ## Overlap, identical recordings and missing values (checked 2026-11-28)
 
-40 of the 120 recordings (the finger-tapping and resting-state recordings of all 20 control participants) are identical to recordings in the deposit nm000674. `code/shared_recordings_nm000674.tsv` lists the 40 pairs. Do not pool the two datasets as independent data.
+40 of the 120 recordings (the finger-tapping and resting-state recordings of all 20 control participants) are identical to recordings in another dataset of the same study that is not public. `code/shared_recordings.tsv` lists the 40 recordings. Do not pool the two datasets as independent data.
 
 Each recording contains 44 channels.
 
