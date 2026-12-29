@@ -7,8 +7,8 @@
     "Guevara, Edgar",
     "Rivas-Ruvalcaba, Francisco Javier",
     "Kolosovas-Machuca, Eleazar Samuel",
-    "Ram\u00edrez-El\u00edas, Miguel G.",
-    "D\u00edaz de Leon Zapata, Ram\u00f3n",
+    "Ramírez-Elías, Miguel G.",
+    "Díaz de Leon Zapata, Ramón",
     "Ramirez-GarciaLuna, Jose Luis",
     "Ildefonso Rodriguez-Leyva"
   ],
@@ -40,5 +40,6 @@
     "IxM CONAHCYT (project 528)",
     "Frontier Science (project 20884)"
   ],
-  "Version": "1.0.16"
+  "Version": "1.0.16",
+  "DatasetDOI": "10.82901/nemar.nm000657"
 }
