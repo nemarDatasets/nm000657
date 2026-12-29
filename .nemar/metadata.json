@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Functional Near-Infrared Spectroscopy Reveals Delayed Hemodynamic Changes in the Primary Motor Cortex During Fine Motor Tasks and Decreased Interhemispheric Connectivity in Parkinson's Disease Patients",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 patients with Parkinson's disease and 20 age- and sex-matched healthy controls. Participants performed a 10-second finger-tapping task, a 2-minute walking task, and a 6-minute resting-state recording. The data support analysis of delayed hemodynamic responses in primary motor cortex and reduced interhemispheric functional connectivity in Parkinson's disease. This is a BIDS-NIRS (SNIRF) conversion of a public Zenodo release.",
-  "methods_description": "Data were recorded with an Artinis Brite MKII continuous-wave fNIRS system at 757 and 843 nm, using 10 sources and 8 detectors (22 channels, including short-separation channels). Sampling rates were 25, 50 or 75 Hz. Tasks were finger tapping, a 2-minute walk and 6-minute resting state. Files are raw CW intensity in SNIRF format.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 20 patients with Parkinson's disease and 20 age- and sex-matched healthy controls. Data cover a 10-second finger-tapping task, a 2-minute walking task, and a 6-minute resting-state session, acquired with an Artinis Brite MKII system. The dataset supports investigation of delayed hemodynamic responses in primary motor cortex and reduced interhemispheric functional connectivity in Parkinson's disease.",
+  "methods_description": "fNIRS recorded with an Artinis Brite MKII (757 and 843 nm; 10 sources, 8 detectors; 20 long and 2 short channels) at 25, 50 or 75 Hz during finger tapping, walking and resting-state tasks. Data are stored as raw continuous-wave intensity in SNIRF format, converted to BIDS-NIRS.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -139,5 +139,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "0793d764a902c42ce67ecc0a564490fd6b7e11f8a0cf11fadd47d4205b165b4a"
+  "source_hash": "64ee790f1f9279588a5bd5b9db56e9b6e4b46df7f3e7174e2c648654ec5bb7fc"
 }
